@@ -50,5 +50,5 @@ vec4 scanline(vec4 col)
 
 void main()
 {
-  gl_FragColor = scanline(blur(3.0));
+  out_fragColor = scanline(blur(3.0));
 }
